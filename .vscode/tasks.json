@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "C/C++: gcc Build Project",
+            "command": "D:/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r6/mingw64/bin/gcc.exe",
+            "args": [
+                "-g",
+                "${workspaceFolder}\\src\\main.c",      // 明确指定主函数
+                "${workspaceFolder}\\src\\graph.c",     // 明确指定图结构文件
+                "-I",
+                "${workspaceFolder}\\include",
+                "-o",
+                "${workspaceFolder}\\ScenicSystem.exe"   // Windows 下加上 .exe 后缀
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "current": true
+            }
+        }
+    ]
+}

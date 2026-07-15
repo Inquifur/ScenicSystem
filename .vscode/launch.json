@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Scenic System",
+            "type": "cppdbg",
+            "request": "launch",
+
+            "program": "${workspaceFolder}/ScenicSystem.exe",
+
+            "cwd": "${workspaceFolder}",
+
+            "args": [],
+
+            "stopAtEntry": false,
+
+            "externalConsole": true,
+
+            "MIMode": "gdb",
+
+            "miDebuggerPath": "D:/winlibs-x86_64-posix-seh-gcc-15.2.0-mingw-w64ucrt-13.0.0-r6/mingw64/bin/gdb.exe",
+
+            "preLaunchTask": "C/C++: gcc Build Project"
+        }
+    ]
+}
